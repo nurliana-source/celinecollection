@@ -1,0 +1,171 @@
+/* === Dasar === */
+body {
+    font: 14px Verdana, sans-serif;
+    background-color: #fcfbfb;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+/* === Header Judul === */
+h1 {
+    font-size: 24px;
+    font-weight: bold;
+    color: #8d19da;
+    text-align: center;
+    margin: 20px 0;
+    background: linear-gradient(90deg, #FF69B4, #FFB6C1);
+    padding: 10px;
+    border-radius: 10px;
+}
+
+/* === Navigasi Menu === */
+#tabs {
+    display: flex;
+    justify-content: center;
+    background: linear-gradient(90deg, #E3ECF3, #B0C4DE);
+    padding: 10px 0;
+    border-radius: 5px;
+}
+
+#tabs ul {
+    display: flex;
+    gap: 15px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+#tabs a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 18px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    font-family: Verdana, sans-serif;
+    color: #333;
+    border-radius: 5px;
+    background-color: #20d1f1;
+    transition: all 0.3s ease-in-out;
+    min-width: 120px;
+    text-align: center;
+}
+
+#tabs a:hover {
+    background-color: #FFD700;
+    color: #333;
+    transform: scale(1.05);
+}
+
+/* === Tombol Logout & Aksi === */
+.logout-button,
+.button {
+    display: inline-block;
+    padding: 10px 18px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 6px;
+    text-decoration: none;
+    text-align: center;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.logout-button {
+    background-color: #ff4d4d;
+    color: white;
+}
+
+.logout-button:hover {
+    background-color: #e04343;
+}
+
+.button.edit {
+    background-color: #38b6ff;
+    color: white;
+}
+
+.button.edit:hover {
+    background-color: #2c9cd7;
+}
+
+.button.hapus {
+    background-color: #ff5c5c;
+    color: white;
+}
+
+.button.hapus:hover {
+    background-color: #e04343;
+}
+
+/* === Kartu Produk === */
+.produk-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin: 20px;
+}
+
+.produk {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    padding: 15px;
+    width: 250px;
+    text-align: center;
+}
+
+.produk img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.produk-info h3 {
+    margin: 10px 0 5px;
+    color: #8d19da;
+}
+
+/* === Promo Section === */
+.promo {
+    text-align: center;
+    margin: 40px 20px;
+    background-color: #ffe6f0;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* === Footer === */
+footer {
+    background-color: #38b6ff;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+    box-shadow: 0px -2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* === Responsif === */
+@media screen and (max-width: 768px) {
+    footer {
+        font-size: 12px;
+        padding: 10px;
+    }
+
+    .produk {
+        width: 90%;
+    }
+
+    #tabs ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #tabs a {
+        min-width: unset;
+        width: 100%;
+    }
+}
